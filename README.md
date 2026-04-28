@@ -43,7 +43,7 @@
 ║   │  Current_Focus  →  Agentic AI · LLM Pipelines · Automation      │   ║
 ║   │  Learning_Path  →  LangGraph · RAG · Scalable AI Infrastructure  │   ║
 ║   │  Working_On     →  Shadow HR — AI Resume Verification Engine     │   ║
-║   │  Competitive    →  LeetCode 250+ · Codeforces Peak: 1554        │   ║
+║   │  Competitive    →  LeetCode Peak: 1554 · Codeforces Active       │   ║
 ║   │  Achievement    →  Top 0.07% Nationwide — Young Turks 2025      │   ║
 ║   └─────────────────────────────────────────────────────────────────┘   ║
 ║                                                                          ║
@@ -210,8 +210,8 @@
 |:------:|:------|:--------|
 | 🏆 | Young Turks 2025 — Naukri Campus | **99.93 percentile** · Top 0.07% nationwide |
 | ⚔️ | ICPC 2025 | Algorithmic analysis & competitive programming |
-| 🧠 | Codeforces Competitive Programming | Peak Rating: **1554** |
-| 💡 | LeetCode Problem Solving | **250+ problems** solved |
+| 🧠 | LeetCode Competitive Programming | Peak Rating: **1554** · 250+ problems solved |
+| ⚡ | Codeforces Competitive Programming | Active contestant · algorithmic problem solving |
 | 🚀 | Shadow HR — AI Verification Engine | 60+ repos processed in ~1.5–3 min |
 | 🌾 | CropWise AI — Farm Advisory System | End-to-end LangGraph agentic pipeline |
 | 🎯 | HackaPirate & SIH Hackathons | Technical problem-solving under pressure |
@@ -268,11 +268,11 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/animesh-kumar-rai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/animesh-rai-8a0688226/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://animesh197.github.io)
 [![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:animesh.rai2024@nst.rishihood.edu.in)
-[![LeetCode](https://img.shields.io/badge/LeetCode-250%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Animesh197)
-[![Codeforces](https://img.shields.io/badge/Codeforces-Rating%201554-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Animesh197)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Rating%201554-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/AlphaCoderX/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-animeshrai197-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/animeshrai197)
 
 <br/>
 
