@@ -1,115 +1,182 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:0d1117&height=200&section=header&text=Animesh%20Kumar%20Rai&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Systems%20Builder%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18&animation=fadeIn" />
+</div>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Coding+the+future.;Building+scalable+systems.;Continuous+Learner.)](https://git.io/typing-svg)
+<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Animesh197&style=for-the-badge&color=0d1117&labelColor=00d9ff&label=PROFILE+VIEWS" />
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=800&size=22&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=⚡+Coding+the+future%2C+one+commit+at+a+time;🧠+Building+intelligent+systems+that+scale;🚀+LLMs+%7C+LangGraph+%7C+Agentic+AI+Pipelines;🏆+Top+0.07%25+Nationwide+%E2%80%94+Young+Turks+2025;💡+Turning+ideas+into+production-ready+AI)](https://git.io/typing-svg)
+
+<br/>
+
+![](https://komarev.com/ghpvc/?username=Animesh197&style=for-the-badge&color=0d1117&labelColor=00d9ff&label=PROFILE+VIEWS)
+&nbsp;
+[![GitHub followers](https://img.shields.io/github/followers/Animesh197?style=for-the-badge&color=0d1117&labelColor=00d9ff&logo=github&label=FOLLOWERS)](https://github.com/Animesh197)
 
 </div>
 
----
+<br/>
 
-## ❯ whoami
+---
 
 <div align="center">
 
 ```
-╔══════════════════════════════════════════════════════════════╗
-║                    ANIMESH KUMAR RAI                         ║
-║              AI/ML Engineer & Systems Builder                ║
-╠══════════════════════════════════════════════════════════════╣
-║  Current_Focus   →  AI/ML Systems & Automation Pipelines     ║
-║  Learning_Path   →  LLMs · LangGraph · Scalable AI Infra     ║
-║  Working_On      →  Resume Verification Engine (Shadow HR)   ║
-║  Competitive     →  LeetCode 250+ · Codeforces Rating 1554   ║
-║  Education       →  B.Tech AI @ Newton School of Technology  ║
-╚══════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════════════════════╗
+║  ██████╗ ███████╗██╗   ██╗    ████████╗███████╗██████╗ ███╗   ███╗     ║
+║  ██╔══██╗██╔════╝██║   ██║       ██╔══╝██╔════╝██╔══██╗████╗ ████║     ║
+║  ██║  ██║█████╗  ██║   ██║       ██║   █████╗  ██████╔╝██╔████╔██║     ║
+║  ██║  ██║██╔══╝  ╚██╗ ██╔╝       ██║   ██╔══╝  ██╔══██╗██║╚██╔╝██║     ║
+║  ██████╔╝███████╗ ╚████╔╝        ██║   ███████╗██║  ██║██║ ╚═╝ ██║     ║
+║  ╚═════╝ ╚══════╝  ╚═══╝         ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝    ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║                                                                          ║
+║   root@animesh:~$ whoami                                                 ║
+║                                                                          ║
+║   ┌─ Identity ──────────────────────────────────────────────────────┐   ║
+║   │  Name          →  Animesh Kumar Rai                             │   ║
+║   │  Role          →  AI/ML Engineer & Systems Builder              │   ║
+║   │  University    →  Newton School of Technology, Rishihood Univ.  │   ║
+║   │  Degree        →  B.Tech Artificial Intelligence (2024–2028)    │   ║
+║   └─────────────────────────────────────────────────────────────────┘   ║
+║                                                                          ║
+║   ┌─ Status ────────────────────────────────────────────────────────┐   ║
+║   │  Current_Focus  →  Agentic AI · LLM Pipelines · Automation      │   ║
+║   │  Learning_Path  →  LangGraph · RAG · Scalable AI Infrastructure  │   ║
+║   │  Working_On     →  Shadow HR — AI Resume Verification Engine     │   ║
+║   │  Competitive    →  LeetCode 250+ · Codeforces Peak: 1554        │   ║
+║   │  Achievement    →  Top 0.07% Nationwide — Young Turks 2025      │   ║
+║   └─────────────────────────────────────────────────────────────────┘   ║
+║                                                                          ║
+║   root@animesh:~$ █                                                      ║
+╚══════════════════════════════════════════════════════════════════════════╝
 ```
 
 </div>
+
+<br/>
 
 ---
 
 ## ❯ tech.stack
 
-| 🌐 Frontend | ⚙️ Backend & AI | ☁️ Data & DevOps |
-|:-----------:|:---------------:|:----------------:|
-| ![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6) | ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB) ![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=092E20) ![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=ffffff) ![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=chainlink&logoColor=00D9FF) | ![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00) ![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=013243) ![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1) |
-| ![Figma](https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=F24E1E) | ![HuggingFace](https://img.shields.io/badge/HuggingFace-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E) ![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2EAD33) | ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032) ![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=150458) |
+<div align="center">
+
+### 🌐 Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+### ⚙️ Backend & AI/ML
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+
+### ☁️ Data & DevOps
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+<br/>
 
 ---
 
 ## ❯ projects.showcase
 
-### ◈ Shadow HR — AI Resume Verification Engine
+<div align="center">
+
+### 🔥 Shadow HR — AI Resume Verification Engine
+`Python` `Groq LLM` `Playwright` `Sentence-Transformers` `GitHub API`
+
+</div>
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                     SHADOW HR · AUDIT PIPELINE                      │
-└─────────────────────────────────────────────────────────────────────┘
-
-  [ PDF Resume ]
-       │
-       ▼
-  ┌─────────────┐     Groq LLM      ┌──────────────────┐
-  │  PDF Parser │ ─────────────────▶│  Claim Extractor │
-  └─────────────┘                   └────────┬─────────┘
-                                             │
-                          ┌──────────────────▼──────────────────┐
-                          │         GitHub API Enrichment        │
-                          │  · Commit Analysis                   │
-                          │  · README-to-Code Alignment          │
-                          │  · Infrastructure Detection          │
-                          └──────────────────┬──────────────────┘
-                                             │
-                    ┌────────────────────────▼────────────────────────┐
-                    │           Semantic Matching Engine               │
-                    │   Sentence-Transformers · Embedding Batching     │
-                    │   ThreadPoolExecutor · FAISS Similarity          │
-                    └────────────────────────┬────────────────────────┘
-                                             │
-                                             ▼
-                              ┌──────────────────────────┐
-                              │  Credibility Score Report │
-                              │  Recruiter-Ready Output   │
-                              └──────────────────────────┘
-
-  Stack Sophistication Score ──▶  Portfolio Credibility Rank
-  60+ repos processed in ~1.5–3.0 min via parallel enrichment
+╔══════════════════════════════════════════════════════════════════════════╗
+║                   SHADOW HR  ·  AUDIT PIPELINE v1.0                     ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║                                                                          ║
+║   📄 INPUT                                                               ║
+║   ┌─────────────────┐                                                    ║
+║   │   PDF Resume    │                                                    ║
+║   └────────┬────────┘                                                    ║
+║            │                                                             ║
+║            ▼                                                             ║
+║   ┌─────────────────────────────────────────────────────────────────┐   ║
+║   │  STAGE 1 · EXTRACTION          [ Groq LLM ]                     │   ║
+║   │  Parse PDF → Extract Technical Claims → Identify Tech Stack     │   ║
+║   └────────────────────────────┬────────────────────────────────────┘   ║
+║                                │                                         ║
+║                                ▼                                         ║
+║   ┌─────────────────────────────────────────────────────────────────┐   ║
+║   │  STAGE 2 · ENRICHMENT          [ GitHub API + ThreadPool ]      │   ║
+║   │  Async URL Validation → Parallel Repo Fetch → Commit Analysis   │   ║
+║   │  README-to-Code Alignment → Infrastructure Detection            │   ║
+║   └────────────────────────────┬────────────────────────────────────┘   ║
+║                                │                                         ║
+║                                ▼                                         ║
+║   ┌─────────────────────────────────────────────────────────────────┐   ║
+║   │  STAGE 3 · SEMANTIC MATCH      [ Sentence-Transformers ]        │   ║
+║   │  Embedding Batching → FAISS Similarity → Stack Scoring          │   ║
+║   └────────────────────────────┬────────────────────────────────────┘   ║
+║                                │                                         ║
+║                                ▼                                         ║
+║   📊 OUTPUT                                                              ║
+║   ┌─────────────────────────────────────────────────────────────────┐   ║
+║   │  ✅ Credibility Score  ·  📈 Portfolio Rank  ·  📋 Audit Report │   ║
+║   │  60+ repos processed in ~1.5–3.0 min via parallel enrichment    │   ║
+║   └─────────────────────────────────────────────────────────────────┘   ║
+╚══════════════════════════════════════════════════════════════════════════╝
 ```
 
-### ◈ CropWise AI — Farm Advisory System
+<div align="center">
+
+### 🌾 CropWise AI — Farm Advisory System
+`Python` `LangGraph` `FAISS` `HuggingFace` `Streamlit`
+
+</div>
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                   CROPWISE AI · AGENTIC PIPELINE                    │
-└─────────────────────────────────────────────────────────────────────┘
-
-  [ Soil + Climate + Farm Inputs ]
-              │
-              ▼
-  ┌───────────────────────┐
-  │   LangGraph Orchestr. │◀─── Conditional Execution Logic
-  └──────────┬────────────┘
-             │
-     ┌───────┴────────┐
-     ▼                ▼
-┌─────────────┐  ┌──────────────────┐
-│  Linear Reg │  │  FAISS Retrieval │
-│  Yield Pred │  │  RAG Advisory    │
-└──────┬──────┘  └────────┬─────────┘
-       │                  │
-       └────────┬─────────┘
-                ▼
-     ┌─────────────────────┐
-     │  HuggingFace LLM    │
-     │  Explainable Output │
-     └──────────┬──────────┘
-                ▼
-     ┌─────────────────────┐
-     │  Streamlit UI       │
-     │  Bilingual Support  │
-     └─────────────────────┘
+╔══════════════════════════════════════════════════════════════════════════╗
+║                  CROPWISE AI  ·  AGENTIC PIPELINE v1.0                  ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║                                                                          ║
+║   🌱 INPUT: [ Soil Data ] + [ Climate Data ] + [ Farm Parameters ]      ║
+║                              │                                           ║
+║                              ▼                                           ║
+║              ┌───────────────────────────────┐                          ║
+║              │   LangGraph Orchestrator       │                          ║
+║              │   Conditional Execution Logic  │                          ║
+║              └──────────────┬────────────────┘                          ║
+║                             │                                            ║
+║              ┌──────────────┴──────────────┐                            ║
+║              ▼                             ▼                             ║
+║   ┌──────────────────┐         ┌──────────────────────┐                 ║
+║   │  Linear Regression│         │   FAISS Retrieval    │                 ║
+║   │  Yield Prediction │         │   RAG Advisory       │                 ║
+║   │  Rule-Based Flags │         │   Semantic Search    │                 ║
+║   └────────┬─────────┘         └──────────┬───────────┘                 ║
+║            └──────────────┬───────────────┘                             ║
+║                           ▼                                              ║
+║              ┌────────────────────────┐                                  ║
+║              │   HuggingFace LLM      │                                  ║
+║              │   Explainable Output   │                                  ║
+║              │   Risk-Aware Insights  │                                  ║
+║              └────────────┬───────────┘                                  ║
+║                           ▼                                              ║
+║   🖥️  OUTPUT: Streamlit UI · Bilingual Support · Real-time Inference    ║
+╚══════════════════════════════════════════════════════════════════════════╝
 ```
+
+<br/>
 
 ---
 
@@ -117,37 +184,53 @@
 
 <div align="center">
 
-| GitHub Stats | Top Languages |
+| 📊 GitHub Stats | 🗂️ Top Languages |
 |:---:|:---:|
-| [![Animesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Animesh197&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&rank_icon=github)](https://github.com/Animesh197) | [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Animesh197&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9)](https://github.com/Animesh197) |
+| [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Animesh197&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&rank_icon=github&include_all_commits=true&count_private=true)](https://github.com/Animesh197) | [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Animesh197&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9&langs_count=8)](https://github.com/Animesh197) |
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Animesh197&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff)](https://git.io/streak-stats)
+<br/>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Animesh197&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00d9ff&fire=ff6b6b&currStreakLabel=00d9ff&sideLabels=c9d1d9&dates=c9d1d9)](https://git.io/streak-stats)
+
+<br/>
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Animesh197&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true)](https://github.com/Animesh197)
 
 </div>
+
+<br/>
 
 ---
 
 ## ❯ achievements.timeline
 
-| Icon | Event | Outcome |
-|:----:|:------|:--------|
-| 🏆 | Young Turks 2025 — Naukri Campus | 99.93 percentile · Top 0.07% nationwide |
-| ⚔️ | ICPC 2025 | Demonstrated algorithmic analysis & competitive programming |
-| 🧠 | Codeforces Competitive Programming | Peak Rating: 1554 |
-| 💡 | LeetCode Problem Solving | 250+ problems solved |
-| 🚀 | Shadow HR — AI Verification Engine | Processes 60+ repo portfolios in ~1.5–3 min |
+<div align="center">
+
+| &nbsp; | Event | Outcome |
+|:------:|:------|:--------|
+| 🏆 | Young Turks 2025 — Naukri Campus | **99.93 percentile** · Top 0.07% nationwide |
+| ⚔️ | ICPC 2025 | Algorithmic analysis & competitive programming |
+| 🧠 | Codeforces Competitive Programming | Peak Rating: **1554** |
+| 💡 | LeetCode Problem Solving | **250+ problems** solved |
+| 🚀 | Shadow HR — AI Verification Engine | 60+ repos processed in ~1.5–3 min |
 | 🌾 | CropWise AI — Farm Advisory System | End-to-end LangGraph agentic pipeline |
-| 🎯 | HackaPirate & SIH Hackathons | Strong technical problem-solving under pressure |
+| 🎯 | HackaPirate & SIH Hackathons | Technical problem-solving under pressure |
 | 🎓 | B.Tech Artificial Intelligence | Newton School of Technology, Rishihood University |
+
+</div>
+
+<br/>
 
 ---
 
 ## ❯ contribution.graph
 
-<!-- SNAKE ANIMATION — injected by GitHub Actions -->
-<!-- 
-  To enable: create .github/workflows/snake.yml with:
-  
+<div align="center">
+
+<!-- SNAKE ANIMATION — auto-injected by GitHub Actions -->
+<!--
+  Setup: create .github/workflows/snake.yml
+
   name: Generate Snake
   on:
     schedule:
@@ -161,7 +244,6 @@
           with:
             github_user_token: ${{ secrets.GITHUB_TOKEN }}
             outputs: |
-              dist/github-contribution-grid-snake.svg
               dist/github-contribution-grid-snake-dark.svg?palette=github-dark
         - uses: crazy-max/ghaction-github-pages@v3
           with:
@@ -170,9 +252,15 @@
           env:
             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  Then uncomment the img tag below:
+  Then uncomment below:
   <img src="https://raw.githubusercontent.com/Animesh197/Animesh197/output/github-contribution-grid-snake-dark.svg" />
 -->
+
+![snake placeholder](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+<br/>
 
 ---
 
@@ -180,14 +268,14 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/animesh-kumar-rai)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://animesh197.github.io)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:animesh.rai2024@nst.rishihood.edu.in)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/Animesh197)
-[![Codeforces](https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=1F8ACB)](https://codeforces.com/profile/Animesh197)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/animesh-kumar-rai)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://animesh197.github.io)
+[![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:animesh.rai2024@nst.rishihood.edu.in)
+[![LeetCode](https://img.shields.io/badge/LeetCode-250%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Animesh197)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Rating%201554-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Animesh197)
 
-</div>
+<br/>
 
-<div align="center">
-<sub>Built with precision · Powered by curiosity · Driven by impact</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:0d1117&height=120&section=footer&animation=fadeIn" />
+
 </div>
